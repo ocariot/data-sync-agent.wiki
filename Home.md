@@ -1,4 +1,4 @@
-# OCARIoT Data Sync Agent API
+# OCARIoT Data Sync Agent Microservice
 
 This is the service responsible for data synchronization of Fitbit platform with OCARIoT platform.
 

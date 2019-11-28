@@ -36,7 +36,7 @@ user_id: string (A 24-byte hex ID)
 
 
 - `400` Validation errors
-    - [Invalid user id](#ID-Validation-Error)
+    - [Invalid user id](https://github.com/ocariot/data-sync-agent/wiki/Validation-errors#invalid-id)
 
 - `404` Specified resource does not exist. Usually when the URI is incorrect or the resource is not found, or even no longer exists. 
     ```json

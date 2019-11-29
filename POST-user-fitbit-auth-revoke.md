@@ -2,15 +2,15 @@
 
 Revokes the user-associated Fitbit access token.
 
+### URL
+
+> POST https://localhost:5001/v1/users/{user_id}/fitbit/auth/revoke
+
 ### Parameters
 
 ```
 user_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:5001/v1/users/{user_id}/fitbit/auth/revoke
 
 ### Curl example
 

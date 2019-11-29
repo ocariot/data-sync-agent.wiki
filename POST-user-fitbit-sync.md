@@ -2,15 +2,15 @@
 
 Request user data synchronization on Fitbit platform with OCARIoT platform.
 
+### URL
+
+> POST https://localhost:5001/v1/users/{user_id}/fitbit/sync
+
 ### Parameters
 
 ```
 user_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:5001/v1/users/{user_id}/fitbit/sync
 
 ### Curl example
 

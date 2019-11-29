@@ -24,7 +24,7 @@ user_id: string (A 24-byte hex ID)
 
 ### Curl example
 
-> curl -X POST "https://localhost:5001/v1/users/5c86d00c2239a48ea20a0134/fitbit/auth?last_sync=2019-11-18T22%3A01%3A21.256Z" -H "accept: */*" -H "Content-Type: application/json" -d "{\"access_token\":\"eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE0MzAzNDM3MzUsInNjb3BlcyI6Indwcm8gd2xvYyB3bnV0IHdzbGUgd3NldCB3aHIgd3dlaSB3YWN0IHdzb2MiLCJzdWIiOiJBQkNERUYiLCJhdWQiOiJJSktMTU4iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJpYXQiOjE0MzAzNDAxMzV9.z0VHrIEzjsBnjiNMBey6wtu26yHTnSWz_qlqoEpUlpc\",\"refresh_token\":\"c643a63c072f0f05478e9d18b991db80ef6061e4f8e6c822d83fed53e5fafdd7\"}"
+> curl -X POST "https://localhost:5001/v1/users/5c86d00c2239a48ea20a0134/fitbit/auth" -H "accept: */*" -H "Content-Type: application/json" -d "{\"access_token\":\"eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE0MzAzNDM3MzUsInNjb3BlcyI6Indwcm8gd2xvYyB3bnV0IHdzbGUgd3NldCB3aHIgd3dlaSB3YWN0IHdzb2MiLCJzdWIiOiJBQkNERUYiLCJhdWQiOiJJSktMTU4iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJpYXQiOjE0MzAzNDAxMzV9.z0VHrIEzjsBnjiNMBey6wtu26yHTnSWz_qlqoEpUlpc\",\"refresh_token\":\"c643a63c072f0f05478e9d18b991db80ef6061e4f8e6c822d83fed53e5fafdd7\"}"
 
 ### Response body
 
@@ -157,3 +157,11 @@ user_id: string (A 24-byte hex ID)
       "description": "Please try again later."
     }
     ```
+
+### Query Strings (Optional)
+
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operation.
+
+* last_sync
+
+   > https://localhost/v1/users/5c86d00c2239a48ea20a0134/fitbit/auth?last_sync=2019-11-18T22%3A01%3A21.256Z

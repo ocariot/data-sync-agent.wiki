@@ -6,4 +6,4 @@ This is the service responsible for data synchronization of Fitbit platform with
 
 This documentation describes all possible responses for all routes available on this service, with different response types and errors separated by feature.
 
-The [users fitbit auth POST route](https://github.com/ocariot/data-sync-agent/wiki/POST-user-fitbit-auth) is a good start in exploring this document.
+The [users fitbit auth POST](https://github.com/ocariot/data-sync-agent/wiki/POST-user-fitbit-auth) route is a good start in exploring this document.

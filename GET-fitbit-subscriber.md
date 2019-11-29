@@ -6,15 +6,15 @@ When a subscriber is added, or when its URL is changed, Fitbit sends 2 GET reque
 
 For more information see the Fitbit [documentation](https://dev.fitbit.com/build/reference/web-api/subscriptions/#verify-a-subscriber).
 
+### URL
+
+> GET https://localhost:5001/v1/fitbit/subscriber
+
 ### Parameters
 
 ```
 verify: string The subscriber code.
 ```
-
-### URL
-
-> GET https://localhost:5001/v1/fitbit/subscriber
 
 ### Curl example
 

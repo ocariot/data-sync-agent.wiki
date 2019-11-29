@@ -2,15 +2,15 @@
 
 Retrieves user data from Fitbit account.
 
+### URL
+
+> POST https://localhost:5001/v1/users/{user_id}/fitbit/auth
+
 ### Parameters
 
 ```
 user_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:5001/v1/users/{user_id}/fitbit/auth
 
 ### Curl example
 

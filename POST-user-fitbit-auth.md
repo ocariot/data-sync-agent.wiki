@@ -4,15 +4,15 @@ Submit user data from the Fitbit account for use in data synchronization. This m
 
 To find out how to get access token on Fitbit platform see [here](https://dev.fitbit.com/build/reference/web-api/oauth2/).
 
+### URL
+
+> POST https://localhost:5001/v1/users/{user_id}/fitbit/auth
+
 ### Parameters
 
 ```
 user_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:5001/v1/users/{user_id}/fitbit/auth
 
 ### Request body
 ```json

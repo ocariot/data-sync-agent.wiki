@@ -164,4 +164,4 @@ Query strings are used as follows: there must be a question mark following the U
 
 * last_sync
 
-   > https://localhost/v1/users/5c86d00c2239a48ea20a0134/fitbit/auth?last_sync=2019-11-18T22%3A01%3A21.256Z
+   > https://localhost:5001/v1/users/5c86d00c2239a48ea20a0134/fitbit/auth?last_sync=2019-11-18T22%3A01%3A21.256Z

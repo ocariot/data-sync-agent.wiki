@@ -10,11 +10,13 @@ For more information see the Fitbit [documentation](https://dev.fitbit.com/build
 
 > GET https://localhost:5001/v1/fitbit/subscriber
 
-### Parameters
+### Query Strings
 
-```
-verify: string The subscriber code.
-```
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operation.
+
+* verify (the subscriber code)
+
+   > https://localhost:5001/v1/fitbit/subscriber?verify=848a8s4das68d4ad4as86d4asdsad8asd
 
 ### Curl example
 

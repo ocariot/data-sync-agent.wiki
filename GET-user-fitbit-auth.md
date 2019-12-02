@@ -26,14 +26,14 @@ user_id: string (A 24-byte hex ID)
       "status": "valid_token"
     }
     ```
-     **Possible values of the `status` field:**
-      `valid_token` - Valid Access Token: The token is valid.
-      `expired_token` - Expired Access Token: The access token has expired.
-      `invalid_token` - Invalid Access Token: The access token is invalid.
-      `invalid_grant` - Invalid Refresh Token: The refresh token is invalid.
-      `system` - Too Many Requests: The limit of requests has been reached.
-      `client_error` - Generic Error: A not-mapped Fitbit Client error occurs.
-
+     | Possible values of the status field | description |
+     | --------------- | ------------------------------- |
+     | `valid_token` | Valid Access Token: The token is valid. |
+     | `expired_token` | Expired Access Token: The access token has expired. |
+     | `invalid_token` | Invalid Access Token: The access token is invalid. |
+     | `invalid_grant` | Invalid Refresh Token: The refresh token is invalid. |
+     | `system` | Too Many Requests: The limit of requests has been reached. |
+     | `client_error` | Generic Error: A not-mapped Fitbit Client error occurs. |
 
 - `400` Validation errors
     - [Invalid user id](https://github.com/ocariot/data-sync-agent/wiki/Validation-errors#invalid-id)
